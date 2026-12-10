@@ -81,6 +81,8 @@
   "Bad response": "Resposta ruim",
   "Undo to this point": "Desfazer até este ponto",
   "Cannot revert a message that is still being sent": "Não é possível reverter uma mensagem que ainda está sendo enviada",
+  "Permissions cannot be changed while the agent is running": "As permissões não podem ser alteradas enquanto o agente estiver em execução",
+  "Applies to /btw and messages sent after this turn": "Aplica-se a /btw e mensagens enviadas após este turno",
   "Select Model": "Selecionar Modelo",
   "Thinking effort": "Esforço de raciocínio",
   "Controls how much time and quota the model spends reasoning before responding. Higher effort improves accuracy on hard problems, at the cost of slower responses and higher quota use.": "Controla quanto tempo e cota o modelo gasta raciocinando antes de responder. Maior esforço melhora a precisão em problemas difíceis, ao custo de respostas mais lentas e maior uso de cota.",
