@@ -1,0 +1,7 @@
+# Arquivos gerados localmente
+node_modules/
+dist/
+missing-strings.json
+antigravity-ptbr.config.json
+.watcher.pid
+*.log

@@ -1,0 +1,41 @@
+{
+  "name": "antigravity-ptbr",
+  "version": "1.0.0",
+  "description": "Tradutor não-destrutivo em tempo real (PT-BR) para a interface do Google Antigravity Desktop via CDP",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joaomesquita/antigravity-ptbr.git"
+  },
+  "homepage": "https://github.com/joaomesquita/antigravity-ptbr#readme",
+  "bugs": {
+    "url": "https://github.com/joaomesquita/antigravity-ptbr/issues"
+  },
+  "bin": {
+    "antigravity-ptbr": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/cli.mjs start",
+    "attach": "node ./src/cli.mjs attach",
+    "watch": "node ./src/cli.mjs watch",
+    "scan": "node ./src/cli.mjs scan",
+    "doctor": "node ./src/cli.mjs doctor",
+    "revert": "node ./src/cli.mjs revert",
+    "criar-atalho": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/criar-atalho.ps1",
+    "remover-automatico": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/remover-automatico.ps1",
+    "test": "node --test ./tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "pt-br",
+    "portugues",
+    "i18n",
+    "translation",
+    "cdp"
+  ],
+  "license": "MIT"
+}

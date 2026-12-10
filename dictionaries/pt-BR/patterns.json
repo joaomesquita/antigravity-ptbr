@@ -1,0 +1,475 @@
+[
+  {
+    "pattern": "^Just now$",
+    "flags": "i",
+    "replacement": "Agora mesmo"
+  },
+  {
+    "pattern": "^(\\d+)s ago$",
+    "replacement": "há $1s"
+  },
+  {
+    "pattern": "^(\\d+)m ago$",
+    "replacement": "há $1 min"
+  },
+  {
+    "pattern": "^(\\d+)h ago$",
+    "replacement": "há $1 h"
+  },
+  {
+    "pattern": "^(\\d+)d ago$",
+    "replacement": "há $1 d"
+  },
+  {
+    "pattern": "^1 second ago$",
+    "replacement": "há 1 segundo"
+  },
+  {
+    "pattern": "^(\\d+) seconds ago$",
+    "replacement": "há $1 segundos"
+  },
+  {
+    "pattern": "^1 minute ago$",
+    "replacement": "há 1 minuto"
+  },
+  {
+    "pattern": "^(\\d+) minutes ago$",
+    "replacement": "há $1 minutos"
+  },
+  {
+    "pattern": "^1 hour ago$",
+    "replacement": "há 1 hora"
+  },
+  {
+    "pattern": "^(\\d+) hours ago$",
+    "replacement": "há $1 horas"
+  },
+  {
+    "pattern": "^1 day ago$",
+    "replacement": "há 1 dia"
+  },
+  {
+    "pattern": "^(\\d+) days ago$",
+    "replacement": "há $1 dias"
+  },
+  {
+    "pattern": "^1 day$",
+    "replacement": "1 dia"
+  },
+  {
+    "pattern": "^(\\d+) days$",
+    "replacement": "$1 dias"
+  },
+  {
+    "pattern": "^(\\d+)% left$",
+    "replacement": "$1% restante"
+  },
+  {
+    "pattern": "^Resets in (.+)$",
+    "replacement": "Renova em $1"
+  },
+  {
+    "pattern": "^Updated (.+)$",
+    "replacement": "Atualizado às $1"
+  },
+  {
+    "pattern": "^Worked for (.+)$",
+    "replacement": "Trabalhou por $1"
+  },
+  {
+    "pattern": "^Thought for (\\d+)s$",
+    "replacement": "Pensou por $1s"
+  },
+  {
+    "pattern": "^Thought for (\\d+) seconds?$",
+    "replacement": "Pensou por $1 segundos"
+  },
+  {
+    "pattern": "^(\\d+) of (\\d+)$",
+    "replacement": "$1 de $2"
+  },
+  {
+    "pattern": "^Turn (\\d+) of (\\d+)$",
+    "replacement": "Turno $1 de $2"
+  },
+  {
+    "pattern": "^Go to turn (\\d+) of (\\d+)$",
+    "replacement": "Ir para o turno $1 de $2"
+  },
+  {
+    "pattern": "^(\\d+)/(\\d+) steps$",
+    "replacement": "$1/$2 etapas"
+  },
+  {
+    "pattern": "^(\\d+)/(\\d+) steps\\. Show plan$",
+    "replacement": "$1/$2 etapas. Mostrar plano"
+  },
+  {
+    "pattern": "^Show 1 breakdown$",
+    "replacement": "Mostrar 1 detalhamento"
+  },
+  {
+    "pattern": "^Show (\\d+) breakdowns$",
+    "replacement": "Mostrar $1 detalhamentos"
+  },
+  {
+    "pattern": "^1 active conversation$",
+    "replacement": "1 conversa ativa"
+  },
+  {
+    "pattern": "^(\\d+) active conversations$",
+    "replacement": "$1 conversas ativas"
+  },
+  {
+    "pattern": "^Load older messages, showing (\\d+) of (\\d+)$",
+    "replacement": "Carregar mensagens mais antigas, mostrando $1 de $2"
+  },
+  {
+    "pattern": "^Your plan: (.+)$",
+    "replacement": "Seu plano: $1"
+  },
+  {
+    "pattern": "^Project: (.+)$",
+    "replacement": "Projeto: $1"
+  },
+  {
+    "pattern": "^Send feedback as (.+)$",
+    "replacement": "Enviar feedback como $1"
+  },
+  {
+    "pattern": "^Rules: (\\d+) tokens$",
+    "replacement": "Regras: $1 tokens"
+  },
+  {
+    "pattern": "^Skills: (\\d+) tokens$",
+    "replacement": "Habilidades: $1 tokens"
+  },
+  {
+    "pattern": "^Select model, current: (.+)\\. Applies to /btw and messages sent after this turn$",
+    "replacement": "Selecionar modelo, atual: $1. Aplica-se a /btw e mensagens enviadas após este turno"
+  },
+  {
+    "pattern": "^Select model, current: (.+)$",
+    "replacement": "Selecionar modelo, atual: $1"
+  },
+  {
+    "pattern": "^Agent permissions preset selector, current: (.+)$",
+    "replacement": "Seletor de permissões do agente, atual: $1"
+  },
+  {
+    "pattern": "^Agent permissions preset: (.+), Permissions cannot be changed while the agent is running$",
+    "replacement": "Permissões do agente: $1. Não é possível alterar enquanto o agente estiver em execução"
+  },
+  {
+    "pattern": "^You have used some of your 5-hour limit, it will fully refresh in (.+)\\.$",
+    "replacement": "Você usou parte do seu limite de 5 horas; será renovado completamente em $1."
+  },
+  {
+    "pattern": "^You have used some of your weekly limit, it will fully refresh in (.+)\\.$",
+    "replacement": "Você usou parte do seu limite semanal; será renovado completamente em $1."
+  },
+  {
+    "pattern": "^Good to see you, (.+)\\. What's next\\?$",
+    "replacement": "Que bom ver você, $1. O que vamos fazer agora?"
+  },
+  {
+    "pattern": "^Good to see you\\. What's next\\?$",
+    "replacement": "Que bom ver você. O que vamos fazer agora?"
+  },
+  {
+    "pattern": "^Good to see you, ([^.!?]+)([.!]?)$",
+    "replacement": "Que bom ver você, $1$2"
+  },
+  {
+    "pattern": "^Good morning, (.+)\\. What's next\\?$",
+    "replacement": "Bom dia, $1. O que vamos fazer agora?"
+  },
+  {
+    "pattern": "^Good afternoon, (.+)\\. What's next\\?$",
+    "replacement": "Boa tarde, $1. O que vamos fazer agora?"
+  },
+  {
+    "pattern": "^Good evening, (.+)\\. What's next\\?$",
+    "replacement": "Boa noite, $1. O que vamos fazer agora?"
+  },
+  {
+    "pattern": "^Welcome back, (.+)\\. Where should we pick up\\?$",
+    "replacement": "Bem-vindo de volta, $1. De onde vamos continuar?"
+  },
+  {
+    "pattern": "^Welcome back\\. Where should we pick up\\?$",
+    "replacement": "Bem-vindo de volta. De onde vamos continuar?"
+  },
+  {
+    "pattern": "^Welcome back, (.+)\\. What's next\\?$",
+    "replacement": "Bem-vindo de volta, $1. O que vamos fazer agora?"
+  },
+  {
+    "pattern": "^Welcome back, (.+)\\. What are we building today\\?$",
+    "replacement": "Bem-vindo de volta, $1. O que vamos construir hoje?"
+  },
+  {
+    "pattern": "^Welcome back, (.+)\\. What's on the agenda(?: today)?\\?$",
+    "replacement": "Bem-vindo de volta, $1. O que está na pauta hoje?"
+  },
+  {
+    "pattern": "^Welcome back, (.+)\\. Ready to (?:dive in|get started)\\?$",
+    "replacement": "Bem-vindo de volta, $1. Pronto para começar?"
+  },
+  {
+    "pattern": "^Good morning, (.+)\\. What are we building today\\?$",
+    "replacement": "Bom dia, $1. O que vamos construir hoje?"
+  },
+  {
+    "pattern": "^Good afternoon, (.+)\\. What are we building today\\?$",
+    "replacement": "Boa tarde, $1. O que vamos construir hoje?"
+  },
+  {
+    "pattern": "^Good evening, (.+)\\. What are we building today\\?$",
+    "replacement": "Boa noite, $1. O que vamos construir hoje?"
+  },
+  {
+    "pattern": "^Good morning, (.+)\\. Where should we pick up\\?$",
+    "replacement": "Bom dia, $1. De onde vamos continuar?"
+  },
+  {
+    "pattern": "^Good afternoon, (.+)\\. Where should we pick up\\?$",
+    "replacement": "Boa tarde, $1. De onde vamos continuar?"
+  },
+  {
+    "pattern": "^Good evening, (.+)\\. Where should we pick up\\?$",
+    "replacement": "Boa noite, $1. De onde vamos continuar?"
+  },
+  {
+    "pattern": "^Good morning, ([^.!?]+)([.!?]?)$",
+    "replacement": "Bom dia, $1$2"
+  },
+  {
+    "pattern": "^Good afternoon, ([^.!?]+)([.!?]?)$",
+    "replacement": "Boa tarde, $1$2"
+  },
+  {
+    "pattern": "^Good evening, ([^.!?]+)([.!?]?)$",
+    "replacement": "Boa noite, $1$2"
+  },
+  {
+    "pattern": "^Welcome back, ([^.!?]+)([.!?]?)$",
+    "replacement": "Bem-vindo de volta, $1$2"
+  },
+  {
+    "pattern": "^(?:Hey|Hi|Hello),? (.+), what should we build today\\?$",
+    "replacement": "Olá $1, o que vamos construir hoje?"
+  },
+  {
+    "pattern": "^(?:Hey|Hi|Hello),? (.+), what are we building today\\?$",
+    "replacement": "Olá $1, o que vamos construir hoje?"
+  },
+  {
+    "pattern": "^(?:Hey|Hi|Hello),? (.+), what should we work on today\\?$",
+    "replacement": "Olá $1, no que vamos trabalhar hoje?"
+  },
+  {
+    "pattern": "^(?:Hey|Hi|Hello),? (.+), what's next\\?$",
+    "replacement": "Olá $1, o que vamos fazer agora?"
+  },
+  {
+    "pattern": "^(?:Hey|Hi|Hello),? (.+)\\. What's next\\?$",
+    "replacement": "Olá, $1. O que vamos fazer agora?"
+  },
+  {
+    "pattern": "^Ready to build, (.+)\\?$",
+    "replacement": "Pronto para construir, $1?"
+  },
+  {
+    "pattern": "^What's on your mind, (.+)\\?$",
+    "replacement": "O que você tem em mente, $1?"
+  },
+  {
+    "pattern": "^What are we working on, (.+)\\?$",
+    "replacement": "No que vamos trabalhar, $1?"
+  },
+  {
+    "pattern": "^What can I help you with, (.+)\\?$",
+    "replacement": "Como posso ajudar você, $1?"
+  },
+  {
+    "pattern": "^How can I help(?: today)?, (.+)\\?$",
+    "replacement": "Como posso ajudar, $1?"
+  },
+  {
+    "pattern": "^What would you like to build, (.+)\\?$",
+    "replacement": "O que você gostaria de construir, $1?"
+  },
+  {
+    "pattern": "^Let's get started, (.+)([.!]?)$",
+    "replacement": "Vamos começar, $1$2"
+  },
+  {
+    "pattern": "^Select Project (.+)$",
+    "replacement": "Selecionar Projeto $1"
+  },
+  {
+    "pattern": "^Select Environment \\((.+)\\)$",
+    "replacement": "Selecionar Ambiente ($1)"
+  },
+  {
+    "pattern": "^Send Message (.+)$",
+    "replacement": "Enviar Mensagem $1"
+  },
+  {
+    "pattern": "^Record Audio (.+)$",
+    "replacement": "Gravar Áudio $1"
+  },
+  {
+    "pattern": "^Stop recording (.+)$",
+    "flags": "i",
+    "replacement": "Parar gravação $1"
+  },
+  {
+    "pattern": "^Stop record(?:ing)? and send (.+)$",
+    "flags": "i",
+    "replacement": "Parar gravação e enviar $1"
+  },
+  {
+    "pattern": "^Add shortcut for (.+)$",
+    "replacement": "Adicionar atalho para $1"
+  },
+  {
+    "pattern": "^Remove shortcut (.+) for (.+)$",
+    "replacement": "Remover atalho $1 para $2"
+  },
+  {
+    "pattern": "^Shortcut (.+) for (.+)$",
+    "replacement": "Atalho $1 para $2"
+  },
+  {
+    "pattern": "^1 file changed$",
+    "replacement": "1 arquivo alterado"
+  },
+  {
+    "pattern": "^(\\d+) files changed$",
+    "replacement": "$1 arquivos alterados"
+  },
+  {
+    "pattern": "^1 line added$",
+    "replacement": "1 linha adicionada"
+  },
+  {
+    "pattern": "^(\\d+) lines added$",
+    "replacement": "$1 linhas adicionadas"
+  },
+  {
+    "pattern": "^1 line removed$",
+    "replacement": "1 linha removida"
+  },
+  {
+    "pattern": "^(\\d+) lines removed$",
+    "replacement": "$1 linhas removidas"
+  },
+  {
+    "pattern": "^(\\d+) running$",
+    "replacement": "$1 em execução"
+  },
+  {
+    "pattern": "^(\\d+) active$",
+    "replacement": "$1 ativos"
+  },
+  {
+    "pattern": "^(\\d+) items?$",
+    "replacement": "$1 itens"
+  },
+  {
+    "pattern": "^(\\d+) results?$",
+    "replacement": "$1 resultados"
+  },
+  {
+    "pattern": "^Showing (\\d+) of (\\d+)$",
+    "replacement": "Mostrando $1 de $2"
+  },
+  {
+    "pattern": "^Version (.+)$",
+    "replacement": "Versão $1"
+  },
+  {
+    "pattern": "^12:(\\d{2}) AM$",
+    "replacement": "00:$1"
+  },
+  {
+    "pattern": "^([1-9]):(\\d{2}) AM$",
+    "replacement": "0$1:$2"
+  },
+  {
+    "pattern": "^(1[01]):(\\d{2}) AM$",
+    "replacement": "$1:$2"
+  },
+  {
+    "pattern": "^12:(\\d{2}) PM$",
+    "replacement": "12:$1"
+  },
+  {
+    "pattern": "^1:(\\d{2}) PM$",
+    "replacement": "13:$1"
+  },
+  {
+    "pattern": "^2:(\\d{2}) PM$",
+    "replacement": "14:$1"
+  },
+  {
+    "pattern": "^3:(\\d{2}) PM$",
+    "replacement": "15:$1"
+  },
+  {
+    "pattern": "^4:(\\d{2}) PM$",
+    "replacement": "16:$1"
+  },
+  {
+    "pattern": "^5:(\\d{2}) PM$",
+    "replacement": "17:$1"
+  },
+  {
+    "pattern": "^6:(\\d{2}) PM$",
+    "replacement": "18:$1"
+  },
+  {
+    "pattern": "^7:(\\d{2}) PM$",
+    "replacement": "19:$1"
+  },
+  {
+    "pattern": "^8:(\\d{2}) PM$",
+    "replacement": "20:$1"
+  },
+  {
+    "pattern": "^9:(\\d{2}) PM$",
+    "replacement": "21:$1"
+  },
+  {
+    "pattern": "^10:(\\d{2}) PM$",
+    "replacement": "22:$1"
+  },
+  {
+    "pattern": "^11:(\\d{2}) PM$",
+    "replacement": "23:$1"
+  },
+  {
+    "pattern": "^(\\+\\s*)?See (\\d+) more$",
+    "replacement": "$1Ver mais $2"
+  },
+  {
+    "pattern": "^(\\+\\s*)?Show (\\d+) more$",
+    "replacement": "$1Mostrar mais $2"
+  },
+  {
+    "pattern": "^Learn more([.!?:→↗»›\\s]*)$",
+    "flags": "i",
+    "replacement": "Saiba mais$1"
+  },
+  {
+    "pattern": "^Learn more about (.+)$",
+    "flags": "i",
+    "replacement": "Saiba mais sobre $1"
+  },
+  {
+    "pattern": "^Search (.+)\\.\\.\\.$",
+    "replacement": "Pesquisar $1..."
+  }
+]
