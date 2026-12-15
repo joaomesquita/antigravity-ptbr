@@ -452,10 +452,12 @@
   },
   {
     "pattern": "^(\\+\\s*)?See (\\d+) more$",
+    "flags": "i",
     "replacement": "$1Ver mais $2"
   },
   {
     "pattern": "^(\\+\\s*)?Show (\\d+) more$",
+    "flags": "i",
     "replacement": "$1Mostrar mais $2"
   },
   {

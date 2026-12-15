@@ -6,7 +6,7 @@
 
 Tradutor **não-destrutivo**, **open-source** e **zero-dependências** para traduzir em tempo real a interface do **Google Antigravity Desktop (2.x)** para **Português do Brasil (PT-BR)**.
 
-> Testado no **Google Antigravity 2.39.0** (Windows 11 com Controle Inteligente de Aplicativos / Smart App Control ativado).
+> Testado no **Google Antigravity 2.39.0 e 2.40.0** (Windows 11 com Controle Inteligente de Aplicativos / Smart App Control ativado).
 
 ---
 
@@ -17,7 +17,7 @@ Tradutor **não-destrutivo**, **open-source** e **zero-dependências** para trad
 - **Fixável na Barra de Tarefas:** funciona com o ícone oficial do Antigravity e sem abrir janela preta de terminal.
 - **Reversível instantaneamente:** pressione **`Ctrl + Alt + Shift + L`** dentro do Antigravity para alternar entre **Português (BR)** e **Inglês (Original)** sem reiniciar.
 - **Seguro para código e conversas:** ignora blocos `<pre>`, `<code>`, editores (`.monaco-editor`, `.xterm`), inputs e mensagens do chat, traduzindo apenas a interface, tooltips e placeholders.
-- **Mais de 915 termos + 117 padrões dinâmicos** em [dictionaries/pt-BR/](dictionaries/pt-BR/) — cobrindo barra lateral, configurações completas, atalhos de teclado, modelos/uso, voz, navegador integrado, controle remoto, automações (incluindo horários 24h), personalizações, saudações e Swarm Board.
+- **Mais de 935 termos + 117 padrões dinâmicos** em [dictionaries/pt-BR/](dictionaries/pt-BR/) — cobrindo barra lateral, configurações completas, atalhos de teclado, modelos/uso, voz, navegador integrado, controle remoto, automações (incluindo horários 24h), personalizações, saudações e Swarm Board.
 - **Modo Coletor (`npm run scan`):** detecta automaticamente textos novos em futuras versões do Antigravity para facilitar atualizações da comunidade.
 
 ---
