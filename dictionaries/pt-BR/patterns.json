@@ -161,6 +161,14 @@
     "replacement": "Permissões do agente: $1. Não é possível alterar enquanto o agente estiver em execução"
   },
   {
+    "pattern": "^Your plan's baseline quota will refresh on (.+)\\. To continue using this model now, enable AI Credit overages\\.$",
+    "replacement": "A cota base do seu plano será renovada em $1. Para continuar usando este modelo agora, ative o uso excedente de Créditos de IA."
+  },
+  {
+    "pattern": "^Your plan's baseline quota will refresh on (.+)\\.$",
+    "replacement": "A cota base do seu plano será renovada em $1."
+  },
+  {
     "pattern": "^You have used some of your 5-hour limit, it will fully refresh in (.+)\\.$",
     "replacement": "Você usou parte do seu limite de 5 horas; será renovado completamente em $1."
   },
