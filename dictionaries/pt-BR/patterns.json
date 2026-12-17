@@ -339,6 +339,16 @@
     "replacement": "Parar gravação e enviar $1"
   },
   {
+    "pattern": "^Recording (\\d+:\\d{2})$",
+    "flags": "i",
+    "replacement": "Gravando $1"
+  },
+  {
+    "pattern": "^Transcribing (.+)$",
+    "flags": "i",
+    "replacement": "Transcrevendo $1"
+  },
+  {
     "pattern": "^Add shortcut for (.+)$",
     "replacement": "Adicionar atalho para $1"
   },

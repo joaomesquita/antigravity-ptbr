@@ -97,6 +97,7 @@ export function installAntigravityTranslator(config) {
 
   const TRANSLATABLE_ATTRS = [
     'placeholder',
+    'data-placeholder',
     'title',
     'aria-label',
     'aria-description',
