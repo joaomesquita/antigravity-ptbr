@@ -21,6 +21,8 @@
   "Set up": "Configurar",
   "Reset": "Redefinir",
   "Restore": "Restaurar",
+  "Undo": "Desfazer",
+  "Redo": "Refazer",
   "Refresh": "Atualizar",
   "Refreshing...": "Atualizando...",
   "Reload": "Recarregar",
